@@ -1,7 +1,5 @@
 # THE MONOLITH | Luxury Estates
 
-![THE MONOLITH Banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
-
 **THE MONOLITH** es una plataforma web de bienes raíces de lujo diseñada bajo el concepto de "Editorial Arquitectónica". El sitio web ofrece una experiencia inmersiva, minimalista y de alto rendimiento, inspirada en las revistas de diseño y arquitectura de alta gama.
 
 ## ✨ Características Principales
