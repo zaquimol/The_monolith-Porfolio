@@ -1,61 +1,50 @@
-# THE MONOLITH | Luxury Estates
+# 🏛️ THE MONOLITH | Luxury Real Estate Digital Experience
 
-**THE MONOLITH** es una plataforma web de bienes raíces de lujo diseñada bajo el concepto de "Editorial Arquitectónica". El sitio web ofrece una experiencia inmersiva, minimalista y de alto rendimiento, inspirada en las revistas de diseño y arquitectura de alta gama.
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind](https://img.shields.io/badge/Tailwind-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Status](https://img.shields.io/badge/Status-Live_Project-success)](#)
 
-## ✨ Características Principales
-
-- **Diseño "The Curated Monolith"**: Estética premium sin bordes, con un uso sofisticado del espacio negativo y tipografía asimétrica.
-- **Optimización de Próxima Generación**: Todas las imágenes han sido convertidas a formato **WebP**, reduciendo significativamente el peso de la página y mejorando el SEO (Lighthouse Score).
-- **Internacionalización (i18n)**: Soporte completo en **Español** e **Inglés**, permitiendo una experiencia global perfecta.
-- **Navegación Fluida**: Transiciones suaves y sistema de anclaje inteligente para CTAs que te llevan directamente a las secciones de contacto.
-- **Responsivo al 100%**: Adaptado para una experiencia de lujo tanto en dispositivos móviles como en pantallas ultra-wide.
-
-## 🛠️ Tecnologías Utilizadas
-
-- **Frontend**: [React 19](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Estilos**: [Tailwind CSS v4](https://tailwindcss.com/)
-- **Animaciones**: [Motion](https://motion.dev/)
-- **Traducción**: [react-i18next](https://react.i18next.com/)
-- **Iconos**: [Google Material Symbols](https://fonts.google.com/icons)
-
-## 🚀 Cómo Empezar
-
-### Requisitos Previos
-
-- **Node.js** (Versión 18 o superior recomendada)
-- **npm** o **yarn**
-
-### Instalación
-
-1. Clona el repositorio.
-2. Instala las dependencias:
-   ```bash
-   npm install
-   ```
-
-### Desarrollo
-
-Para iniciar el servidor de desarrollo con Hot Module Replacement (HMR):
-```bash
-npm run dev
-```
-
-### Producción
-
-Para generar una versión optimizada para despliegue:
-```bash
-npm run build
-```
-La salida se encontrará en la carpeta `/dist`.
-
-## 📂 Estructura del Proyecto
-
-- `src/assets/img`: Imágenes optimizadas en formato .webp.
-- `src/components`: Componentes reutilizables (Layout, etc.).
-- `src/pages`: Pantallas principales de la aplicación.
-- `src/i18n.ts`: Configuración y diccionarios de traducción.
-- `public/`: Activos estáticos como el favicon.
+**THE MONOLITH** no es solo un sitio web; es una pieza de **ingeniería digital y editorial arquitectónica**. Diseñado para el mercado inmobiliario de ultra-lujo, este proyecto transforma la navegación convencional en una experiencia inmersiva, minimalista y de altísimo rendimiento.
 
 ---
 
-*Diseñado con precisión arquitectónica por THE MONOLITH Team.*
+## 🎯 El Desafío y la Solución
+
+| Problema del Cliente | Mi Solución como Desarrollador |
+| :--- | :--- |
+| **Baja retención:** Los usuarios se iban por tiempos de carga lentos. | **Optimización Extrema:** Implementé formato **WebP** y Lazy Loading, logrando una carga casi instantánea. |
+| **Imagen genérica:** El sitio anterior no reflejaba "Lujo". | **Diseño de Autor:** Apliqué una estética *Brutalista-Minimalista* con asimetría editorial y espacios negativos. |
+| **Barrera Idiomática:** Pérdida de clientes extranjeros. | **Ecosistema i18n:** Sistema multilingüe nativo (ES/EN) para una expansión global sin fricciones. |
+
+---
+
+## ✨ Características de Alto Nivel
+
+* **⚡ Arquitectura Local-First & Vite**: Desarrollado para ser rápido, modular y fácil de escalar.
+* **🎨 UI/UX Premium**: Uso sofisticado de capas tonales y tipografía de alto contraste (sin bordes ruidosos).
+* **🌍 Global Reach**: Soporte completo para internacionalización con `react-i18next`.
+* **📱 Responsive de Lujo**: Experiencia fluida desde un smartphone hasta pantallas ultra-wide 4K.
+* **🎬 Animaciones Cinematográficas**: Transiciones suaves y orgánicas utilizando **Motion**.
+
+---
+
+## 🛠️ Stack Tecnológico
+
+* **Core**: React 19 (Última versión estable).
+* **Styling**: Tailwind CSS v4 (Aprovechando variables CSS modernas).
+* **Icons**: Lucide React & Google Material Symbols.
+* **Build Tool**: Vite (Para una experiencia de desarrollo ultrarrápida).
+* **Deployment**: GitHub Pages con integración CI/CD manual.
+
+---
+
+## 🏗️ Estructura del Proyecto
+
+```text
+src/
+├── assets/      # Imágenes WebP de alta fidelidad y optimizadas.
+├── components/  # Componentes atómicos y funcionales (Layout, Nav, etc.).
+├── pages/       # Vistas principales (Home, Apartments, Amenities).
+├── i18n/        # Diccionarios y lógica de traducción.
+└── App.tsx      # Orquestación de rutas y lógica global.
